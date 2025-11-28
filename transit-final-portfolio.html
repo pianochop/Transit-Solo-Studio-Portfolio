@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Transit - Els Brady Portfolio</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Helvetica Neue', Arial, sans-serif;
+            background: #0a0a0f;
+            color: #ccc;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 3rem 2rem;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 4rem;
+            padding-bottom: 2rem;
+            border-bottom: 1px solid #333;
+        }
+
+        h1 {
+            font-size: 4rem;
+            font-weight: 300;
+            letter-spacing: 1rem;
+            color: #fff;
+            margin-bottom: 1rem;
+        }
+
+        .subtitle {
+            font-size: 1.2rem;
+            color: #888;
+            letter-spacing: 0.3rem;
+            text-transform: uppercase;
+        }
+
+        h2 {
+            font-size: 2rem;
+            font-weight: 400;
+            letter-spacing: 0.3rem;
+            color: #fff;
+            margin: 3rem 0 1.5rem 0;
+            padding-bottom: 0.5rem;
+            border-bottom: 1px solid #444;
+        }
+
+        h3 {
+            font-size: 1.4rem;
+            font-weight: 500;
+            color: #ddd;
+            margin: 2rem 0 1rem 0;
+        }
+
+        p {
+            margin-bottom: 1.2rem;
+            font-size: 1.1rem;
+            color: #aaa;
+        }
+
+        .project-overview {
+            background: rgba(255, 255, 255, 0.03);
+            padding: 2rem;
+            margin: 2rem 0;
+            border-left: 3px solid #666;
+        }
+
+        .prototype-embed {
+            margin: 3rem 0;
+            text-align: center;
+        }
+
+        .prototype-embed iframe {
+            width: 100%;
+            max-width: 900px;
+            height: 600px;
+            border: 1px solid #333;
+            border-radius: 8px;
+        }
+
+        .video-container {
+            position: relative;
+            width: 100%;
+            max-width: 900px;
+            margin: 2rem auto;
+            background: #000;
+            border: 1px solid #333;
+            border-radius: 8px;
+            overflow: hidden;
+        }
+
+        .before-after {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 2rem;
+            margin: 2rem 0;
+        }
+
+        .before-after-item {
+            background: rgba(255, 255, 255, 0.02);
+            padding: 1.5rem;
+            border: 1px solid #333;
+            border-radius: 4px;
+        }
+
+        .before-after-item h4 {
+            color: #fff;
+            margin-bottom: 1rem;
+            font-size: 1.2rem;
+            text-transform: uppercase;
+            letter-spacing: 0.2rem;
+        }
+
+        .decision-box {
+            background: rgba(100, 150, 255, 0.05);
+            border-left: 3px solid #4a90e2;
+            padding: 1.5rem;
+            margin: 1.5rem 0;
+        }
+
+        .decision-box h4 {
+            color: #6ba3ff;
+            margin-bottom: 0.8rem;
+            font-size: 1.1rem;
+        }
+
+        ul {
+            margin: 1rem 0 1rem 2rem;
+        }
+
+        li {
+            margin-bottom: 0.8rem;
+            color: #aaa;
+        }
+
+        .highlight {
+            color: #fff;
+            font-weight: 500;
+        }
+
+        .process-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin: 2rem 0;
+        }
+
+        .process-card {
+            background: rgba(255, 255, 255, 0.03);
+            padding: 1.5rem;
+            border: 1px solid #333;
+            border-radius: 4px;
+        }
+
+        .process-card h4 {
+            color: #fff;
+            margin-bottom: 1rem;
+            font-size: 1.1rem;
+        }
+
+        .reflection {
+            background: rgba(255, 255, 255, 0.05);
+            padding: 2rem;
+            margin: 3rem 0;
+            border-radius: 8px;
+        }
+
+        .link {
+            color: #6ba3ff;
+            text-decoration: none;
+            border-bottom: 1px solid transparent;
+            transition: border-color 0.3s;
+        }
+
+        .link:hover {
+            border-bottom-color: #6ba3ff;
+        }
+
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 2.5rem;
+                letter-spacing: 0.5rem;
+            }
+
+            .before-after {
+                grid-template-columns: 1fr;
+            }
+
+            .container {
+                padding: 2rem 1rem;
+            }
+        }
+
+        @media print {
+            body {
+                background: white;
+                color: #000;
+            }
+            
+            h1, h2, h3, .highlight {
+                color: #000;
+            }
+            
+            .project-overview, .decision-box, .before-after-item, .process-card, .reflection {
+                border: 1px solid #ccc;
+                background: #f9f9f9;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>TRANSIT</h1>
+            <p class="subtitle">Motion-Reactive Audiovisual Installation</p>
+        </header>
+
+        <section class="project-overview">
+            <h3>Project Context</h3>
+            <p>Transit was created for Solo Studio as a proposal for NXNE's Art Program. The project explores themes of movement, transformation, and liminal spaces through an immersive installation where visitors' presence directly shapes their sonic and visual experience.</p>
+            
+            <p><span class="highlight">My Role:</span> Concept development, audio design planning, visual system prototyping, technical implementation, user testing</p>
+            
+            <p><span class="highlight">Tools Used:</span> React (prototype), Python/OpenCV (video processing), conceptual audio design, motion detection systems</p>
+        </section>
+
+        <h2>Working Prototype</h2>
+        <div class="prototype-embed">
+            <p style="margin-bottom: 1rem; color: #888;">Interactive web prototype demonstrating motion-reactive line generation</p>
+            <iframe src="https://claude.ai/public/artifacts/3f97ddfe-422e-42ca-b44f-ffd020f04d3f" title="Transit Prototype"></iframe>
+            <p style="margin-top: 1rem;"><a href="https://claude.ai/public/artifacts/3f97ddfe-422e-42ca-b44f-ffd020f04d3f" class="link" target="_blank">Open prototype in new window →</a></p>
+        </div>
+
+        <h2>Development Process & Refinement</h2>
+
+        <h3>Initial Concept vs. Final Direction</h3>
+        <div class="before-after">
+            <div class="before-after-item">
+                <h4>Initial Concept</h4>
+                <ul>
+                    <li>Complex 3D visuals with Porter Robinson-inspired aesthetics</li>
+                    <li>Dense particle systems and colorful gradients</li>
+                    <li>Emphasis on visual spectacle and immersion through complexity</li>
+                    <li>Multiple overlapping visual layers</li>
+                    <li>Webcam-based motion detection</li>
+                </ul>
+            </div>
+            <div class="before-after-item">
+                <h4>Final Direction</h4>
+                <ul>
+                    <li>Minimal white angular line tracers</li>
+                    <li>Restrained particle generation (max 150 on screen)</li>
+                    <li>Emphasis on contemplative space and breathing room</li>
+                    <li>Clean, sparse aesthetic with intentional negative space</li>
+                    <li>Simulated motion zones for reliable demonstration</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="decision-box">
+            <h4>Why This Change?</h4>
+            <p>The shift from complexity to minimalism was driven by user testing feedback and alignment with the project's conceptual goals. Initial prototypes felt visually overwhelming and distracted from the core concept of liminal, transitional spaces. By stripping back to essential elements—thin white lines with angular geometry—the work became more contemplative and allowed visitors' movement to feel more significant.</p>
+            
+            <p>This restraint also mirrors my approach to music production and mixing: knowing when to remove elements is as important as knowing what to add. The minimal aesthetic creates space for individual interpretation rather than prescribing an experience.</p>
+        </div>
+
+        <h3>Key Design Decisions & Rationale</h3>
+
+        <div class="process-grid">
+            <div class="process-card">
+                <h4>Visual Aesthetic</h4>
+                <p><span class="highlight">Decision:</span> Ultra-minimal white lines on near-black background</p>
+                <p><span class="highlight">Why:</span> Reduces visual noise, focuses attention on motion and emergence. The starkness creates contrast that makes subtle movement feel significant. This aesthetic choice reflects the project's theme of in-between spaces—not overwhelming, but present.</p>
+            </div>
+
+            <div class="process-card">
+                <h4>Particle Behavior</h4>
+                <p><span class="highlight">Decision:</span> Angular, segmented lines rather than smooth curves</p>
+                <p><span class="highlight">Why:</span> Creates geometric, crystalline quality that feels more ethereal and less organic. The sharp angles give a sense of digital/synthetic space, reinforcing that this is a constructed environment responding to presence.</p>
+            </div>
+
+            <div class="process-card">
+                <h4>Motion Detection Approach</h4>
+                <p><span class="highlight">Decision:</span> Moved from webcam to simulated zones for prototype</p>
+                <p><span class="highlight">Why:</span> Browser camera permissions were unreliable for demonstrations. Simulated zones allowed consistent, repeatable testing and clearer communication of the three-zone concept. For full installation, would use PIR or depth sensors.</p>
+            </div>
+
+            <div class="process-card">
+                <h4>Particle Density</h4>
+                <p><span class="highlight">Decision:</span> Limited to 150 particles max, slow generation rate</p>
+                <p><span class="highlight">Why:</span> Initial versions generated too many particles too quickly, creating visual chaos. By drastically reducing density (from 600+ to 150 max), each line became more visible and meaningful. The restraint makes the piece feel intentional rather than technical.</p>
+            </div>
+
+            <div class="process-card">
+                <h4>Color Palette</h4>
+                <p><span class="highlight">Decision:</span> Pure white on dark background, no color variation</p>
+                <p><span class="highlight">Why:</span> Color variation felt arbitrary and decorative. Monochrome palette maintains focus and creates cohesive atmosphere. Also practical: in full installation, white lines would be easier to project across varying wall surfaces.</p>
+            </div>
+
+            <div class="process-card">
+                <h4>Audio Approach (Conceptual)</h4>
+                <p><span class="highlight">Decision:</span> Three-zone layered soundscape with spatial mixing</p>
+                <p><span class="highlight">Why:</span> Audio zones mirror visual zones, creating coherent multisensory experience. Layering approach allows complex sound to emerge from simple individual elements—visitors compose their own experience through movement.</p>
+            </div>
+        </div>
+
+        <h2>Technical Implementation</h2>
+
+        <h3>Prototype Development</h3>
+        <p>The prototype was built in React using HTML5 Canvas for real-time rendering. Motion detection logic samples video frames, calculates pixel-level differences, and generates particles at motion locations with intensity based on movement magnitude.</p>
+
+        <p>Key technical challenges included:</p>
+        <ul>
+            <li><span class="highlight">Performance optimization:</span> Balancing visual quality with smooth frame rates required careful particle management and canvas clearing strategies</li>
+            <li><span class="highlight">Motion sensitivity:</span> Finding the right threshold for motion detection—too sensitive creates chaos, too insensitive feels unresponsive</li>
+            <li><span class="highlight">Cross-browser compatibility:</span> Camera API limitations led to development of simulated motion zones for consistent demonstration</li>
+        </ul>
+
+        <h3>What the Prototype Validates</h3>
+        <p>This prototype successfully demonstrates:</p>
+        <ul>
+            <li>Real-time motion-reactive visual generation is technically feasible and performant</li>
+            <li>The minimal aesthetic effectively communicates the contemplative, liminal quality intended</li>
+            <li>Three-zone interaction model creates layered complexity without overwhelming visitors</li>
+            <li>The core mechanic—movement generating visual response—is engaging and intuitive</li>
+        </ul>
+
+        <h2>Connection to Practice</h2>
+
+        <p>While Transit represents a departure from my primary focus (solo artistry and mix engineering), it connects to my broader practice in meaningful ways:</p>
+
+        <div class="decision-box">
+            <h4>Spatial Audio Thinking</h4>
+            <p>Designing the three-zone audio concept required thinking about how sound occupies and moves through physical space. This directly applies to mixing—understanding stereo field, depth, and how elements occupy sonic space. Working on Transit strengthened my ability to think spatially about audio, which translates to better mixes and more immersive production.</p>
+        </div>
+
+        <div class="decision-box">
+            <h4>Atmospheric Sound Design</h4>
+            <p>The layered, evolving soundscape approach mirrors how I build textures and atmospheres in my own music. Creating contemplative sonic environments—whether in a song, a mix, or an installation—requires similar sensibilities: restraint, intentionality, trusting space and silence.</p>
+        </div>
+
+        <div class="decision-box">
+            <h4>Conceptual Clarity</h4>
+            <p>Learning to articulate artistic intent clearly (through proposals, presentations, artist statements) strengthens my ability to communicate about my own music. Being able to explain *why* creative decisions were made is valuable whether discussing an installation, a mix, or a song.</p>
+        </div>
+
+        <h2>Reflection</h2>
+
+        <div class="reflection">
+            <h3>What Worked</h3>
+            <p><span class="highlight">Minimalism as strength:</span> The decision to strip back to essential elements was the right call. The final aesthetic feels cohesive, intentional, and aligns with the project's conceptual goals.</p>
+
+            <p><span class="highlight">User testing process:</span> Feedback revealed that the ambiguity—which I initially worried about—was actually the project's strength. People appreciated that it didn't prescribe meaning, allowing personal interpretation.</p>
+
+            <p><span class="highlight">Technical execution:</span> The prototype functions reliably and effectively demonstrates the core concept. Being able to show a working system rather than just describing it made the proposal more compelling.</p>
+
+            <h3>What I'd Improve</h3>
+            <p><span class="highlight">Audio implementation:</span> The prototype is visual-only. In the full installation, the audio component would be as important as the visuals. I'd develop the three-zone soundscape using tools like Ableton Live + Max for Live, with spatial audio mixing creating a wraparound sonic environment.</p>
+
+            <p><span class="highlight">Physical sensor integration:</span> Moving from simulated zones to actual PIR or depth sensors would make the installation feel more organic and responsive. Testing different sensor types and placements would be crucial.</p>
+
+            <p><span class="highlight">Contextual framing:</span> Some testers needed explanation to understand this was a prototype for a spatial installation. For exhibition, I'd develop better contextual materials (signage, documentation) that guide without over-explaining.</p>
+
+            <p><span class="highlight">Scale and iteration:</span> The prototype demonstrates one zone's visual system. Building out all three zones with distinct but cohesive visual languages would create richer layering and give visitors more to discover through movement.</p>
+
+            <h3>What I Learned</h3>
+            <p>Transit taught me that skills are transferable even when projects differ from your primary practice. Spatial thinking, atmospheric design, and conceptual clarity apply whether you're making installations or mixing records.</p>
+
+            <p>I also learned to embrace restraint and ambiguity as artistic choices. Not everything needs to be explained or maximalist. Sometimes the most powerful work holds space for interpretation rather than prescribing experience.</p>
+
+            <p>Finally, prototyping validates ideas more effectively than descriptions. Being able to show a working system—even a simplified one—communicates concept and feasibility in ways words can't.</p>
+
+            <h3>Looking Forward</h3>
+            <p>While I'm not pursuing installation art as a primary path, the skills developed here—spatial audio design, creating contemplative environments, translating concepts into functional systems—will inform my work as a mix engineer and solo artist. Understanding how to craft immersive sonic experiences applies whether you're designing an installation, mixing a record, or performing live.</p>
+
+            <p>My focus remains on building a career as a mix engineer (through LAITS and freelance work) and developing as a solo artist. But Transit demonstrated that thinking expansively about how sound occupies space and shapes experience makes me better at both.</p>
+        </div>
+
+        <footer style="margin-top: 4rem; padding-top: 2rem; border-top: 1px solid #333; text-align: center; color: #666;">
+            <p>Els Brady | Solo Studio | Fall 2024</p>
+            <p style="margin-top: 0.5rem; font-size: 0.9rem;">
+                <a href="https://claude.ai/public/artifacts/3f97ddfe-422e-42ca-b44f-ffd020f04d3f" class="link" target="_blank">View Interactive Prototype</a>
+            </p>
+        </footer>
+    </div>
+</body>
+</html>
